@@ -17,6 +17,12 @@ To launch the application for the first time, you shall clone it to your PC:
 git clone --recursive git@github.com:idenisovs/money-saver.git
 ```
 
+Or for HTTPS version:
+
+```bash
+git clone --recursive https://github.com/idenisovs/money-saver.git
+```
+
 That will get the latest production versions of [backend](https://github.com/idenisovs/money-saver-backend) and [frontend](https://github.com/idenisovs/money-saver-frontend) parts of application and their submodules too.
 
 **Note**: Check the [backend](https://github.com/idenisovs/money-saver-backend/blob/master/README.md) (**first**) and [frontend](https://github.com/idenisovs/money-saver-frontend/blob/master/README.md) _README_ files for setup instructions and future steps.
