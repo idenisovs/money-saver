@@ -10,7 +10,7 @@ The purpose of **Money Saver** application is to help to manage the everyday exp
 ### Notes
 
 * No database server required at the moment, as data stored with help of [SQLite3](https://www.sqlite.org/index.html);
-* [Memcached](https://memcached.org/) might be used to store client`s sessions but is not necessarily;
+* [Memcached](https://memcached.org/) might be used to store client’s sessions but is not necessarily;
 
 ## Getting Started
 
@@ -48,7 +48,7 @@ The first version of **frontend** was written by [Angular.js](https://angularjs.
 
 Later the [Angular.js](https://angularjs.org/) has been replaced by [Angular 2](https://angular.io/), therefore [TypeScript](https://www.typescriptlang.org/) was introduced. 
 
-In the same time the frontend has been moved into separate repository, so **frontend** and **backend** parts of application has been splitted. 
+In the same time the frontend has been moved into separate repository, so **frontend** and **backend** parts of application has been split. 
 
 In 2021 the backend has been moved to TypeScript too. 
 
